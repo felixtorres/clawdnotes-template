@@ -1,0 +1,8 @@
+{
+  "readableLineLength": false,
+  "alwaysUpdateLinks": true,
+  "promptDelete": false,
+  "showUnsupportedFiles": true,
+  "newLinkFormat": "shortest",
+  "useMarkdownLinks": false
+}
