@@ -1,3 +1,5 @@
+
+
 # ClawdNotes Template
 
 A shareable Obsidian vault template designed for AI-assisted note-taking with Claude Code, OpenCode, Cursor, OpenClaw, and other AI coding assistants.
@@ -111,7 +113,7 @@ This template has opinions. You might disagree. Here's what to change:
 Works with:
 - **Obsidian** — Primary intended use
 - **Claude Code** — Reads CLAUDE.md, supports slash commands
-- **OpenCode** — Compatible (uses AGENTS.md alias)
+- **OpenCode** — Compatible (copy CLAUDE.md to AGENTS.md)
 - **Cursor** — Compatible (copy CLAUDE.md to .cursorrules)
 - **OpenClaw** — Full automation support with cron jobs
 - **Any AI assistant** — CLAUDE.md provides context
